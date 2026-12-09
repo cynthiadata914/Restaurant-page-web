@@ -1,0 +1,23 @@
+{
+  "name": "restaurant-page-web",
+  "version": "1.0.0",
+  "description": "<div align=\"center\">",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cynthiadata914/Restaurant-page-web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/cynthiadata914/Restaurant-page-web/issues"
+  },
+  "homepage": "https://github.com/cynthiadata914/Restaurant-page-web#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
