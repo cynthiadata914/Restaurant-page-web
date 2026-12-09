@@ -1770,3 +1770,35 @@ textarea.input-field {
 }
 .hero-subtitle,
 .header:not(.active) .logo .span {color: #ffb34d; }
+.section-divider.white::after {
+  background-color: var(--page-bg);
+  background-image: none;
+  -webkit-mask-image: url("../images/shape-white.png");
+  mask-image: url("../images/shape-white.png");
+  -webkit-mask-repeat: repeat no-repeat;
+  mask-repeat: repeat no-repeat;
+  -webkit-mask-position: bottom;
+  mask-position: bottom;
+}
+
+.section-divider.gray::after {
+  background-color: var(--isabelline);
+  background-image: none;
+  -webkit-mask-image: url("../images/shape-grey.png");
+  mask-image: url("../images/shape-grey.png");
+  -webkit-mask-repeat: repeat no-repeat;
+  mask-repeat: repeat no-repeat;
+  -webkit-mask-position: bottom;
+  mask-position: bottom;
+}
+
+.cta::before {
+  background-color: var(--isabelline);
+  background-image: none;
+  -webkit-mask-image: url("../images/shape-grey.png");
+  mask-image: url("../images/shape-grey.png");
+  -webkit-mask-repeat: repeat no-repeat;
+  mask-repeat: repeat no-repeat;
+  -webkit-mask-position: bottom;
+  mask-position: bottom;
+}
