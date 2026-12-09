@@ -23,22 +23,23 @@
   --rich-black-fogra-29: hsl(210, 26%, 7%);
   --champagne-pink_20: hsla(23, 61%, 86%, 0.2);
   --independence_30: hsla(245, 17%, 29%, 0.3);
-  --gray-x-11-gray: hsl(0, 0%, 73%);
+  --gray-x-11-gray: #6b6b6b;
   --champagne-pink: hsl(23, 61%, 86%);
   --spanish-gray: hsl(0, 0%, 60%);
-  --sonic-silver: hsl(0, 0%, 47%);
-  --deep-saffron: hsl(32, 100%, 59%);
-  --dark-orange: hsl(28, 100%, 58%);
+  --sonic-silver: #4a3f3a;
+  --deep-saffron: #9a3412;
+  --dark-orange: #9a3412;
   --desert-sand: hsl(23, 49%, 82%);
-  --isabelline: hsl(38, 44%, 96%);
+  --isabelline: #f5e1d8;
   --gainsboro: hsl(0, 0%, 87%);
-  --tangerine: hsl(31, 84%, 50%);
-  --cinnabar: hsl(3, 90%, 55%);
+  --tangerine: #9a3412;
+  --cinnabar: #8f1d2c;
   --black_95: hsla(0, 0%, 0%, 0.95);
   --cultured: hsl(0, 0%, 93%);
   --white: hsl(0, 0%, 100%);
   --black: hsl(0, 0%, 0%);
   --onyx: hsl(0, 0%, 27%);
+  --page-bg: #fff6f0;
 
   /**
    * typography
@@ -148,7 +149,7 @@ html {
 }
 
 body {
-  background-color: var(--white);
+  background-color: var(--page-bg);
   color: var(--sonic-silver);
   font-size: 1.6rem;
   line-height: 1.6;
@@ -1767,3 +1768,5 @@ textarea.input-field {
   .footer-top .container { grid-template-columns: 1.4fr 1fr 1fr 1.6fr; }
 
 }
+.hero-subtitle,
+.header:not(.active) .logo .span {color: #ffb34d; }
